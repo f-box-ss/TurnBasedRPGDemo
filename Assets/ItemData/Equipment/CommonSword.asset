@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fd766146d314c9429a8cf36a051da71, type: 3}
+  m_Name: CommonSword
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData_Equipment
+  itemType: 1
+  itemName: CommonSword
+  icon: {fileID: 21300000, guid: 5264e2ef95da2784b8aa47367806b572, type: 3}
+  itemModel: {fileID: 5548337442740742999, guid: fff42369abd9a384c9a3e0a496ef1471, type: 3}
+  itemId: 692f96ccabeb7c842865e5609a655702
+  itemDescription: "\u957F\u5251:\n\u666E\u901A\u7684\u957F\u5251"
+  strength: 1
+  agility: 0
+  intelligence: 0
+  vitality: 0
+  physicalDamage: 3
+  critPower: 0
+  critChance: 0
+  maxHealth: 0
+  armor: 0
+  evasion: 0
+  magicResistance: 0
+  fireDamage: 0
+  iceDamage: 0
+  poisonDamage: 0
+  arcaneDamage: 0
+  equipmentType: 0

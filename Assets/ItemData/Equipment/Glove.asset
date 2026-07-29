@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fd766146d314c9429a8cf36a051da71, type: 3}
+  m_Name: Glove
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData_Equipment
+  itemType: 1
+  itemName: Glove
+  icon: {fileID: 21300000, guid: 94570b803e04e5440827594080689af7, type: 3}
+  itemModel: {fileID: 4866074888471809226, guid: 9d1b31d1184901041bd346412498aa19, type: 3}
+  itemId: 1f5270f2ae8c6f24da1e27ec0622e897
+  itemDescription: "\u624B\u5957:\n\u666E\u901A\u7684\u624B\u5957"
+  strength: 0
+  agility: 0
+  intelligence: 1
+  vitality: 0
+  physicalDamage: 0
+  critPower: 0
+  critChance: 5
+  maxHealth: 0
+  armor: 0
+  evasion: 0
+  magicResistance: 10
+  fireDamage: 2
+  iceDamage: 0
+  poisonDamage: 0
+  arcaneDamage: 0
+  equipmentType: 4

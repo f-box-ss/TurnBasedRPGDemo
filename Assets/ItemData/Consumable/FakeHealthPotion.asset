@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0609d5a84ba775b43b08e52715344d9c, type: 3}
+  m_Name: FakeHealthPotion
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData_Consumable
+  itemType: 2
+  itemName: FakeHealthPotion
+  icon: {fileID: 21300000, guid: ae9be8649c7860649b7f537c0f47e7de, type: 3}
+  itemModel: {fileID: 7859775389273991165, guid: 2925d73e51c41634786a9f13776e6725, type: 3}
+  itemId: 655a93797d04c754ea7d8974a5ac581b
+  itemDescription: "\u6076\u9B54\u7075\u836F:\n\u5145\u6EE1\u4E86\u9999\u9187\u7684\u90AA\u6076\u6C14\u606F"
+  healthRecovery: 0
+  armorRecovery: 0
+  magicResistanceRecovery: 0
+  applyBuff: 1
+  buffToApply: 4
+  buffDuration: 999

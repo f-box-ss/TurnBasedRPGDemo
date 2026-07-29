@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6307b6ac78df4e38b018e7afcd829431, type: 3}
+  m_Name: StoneShield
+  m_EditorClassIdentifier: Assembly-CSharp::BuffConfigSO
+  type: 5
+  defaultDuration: 12
+  maxDuration: 24
+  isPermanent: 0
+  description: "\u62A4\u7532 +10%\uFF0C\u9B54\u6297 +10%\uFF0C\u6301\u7EED 2 \u56DE\u5408\u3002"
+  isDebuff: 0
+  conflictsWith:
+  armorEffectiveness: 1
+  evasionBonus: 0
+  moveDistancePenalty: 0
+  healthBonus: 0
+  armorBonus: 0
+  magicResistanceBonus: 0
+  armorBonusPercent: 0.1
+  magicResistanceBonusPercent: 0.1
+  armorReductionPercent: 0
+  magicResistanceReductionPercent: 0
+  fireDamagePercent: 1

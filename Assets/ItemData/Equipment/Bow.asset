@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fd766146d314c9429a8cf36a051da71, type: 3}
+  m_Name: Bow
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData_Equipment
+  itemType: 1
+  itemName: Bow
+  icon: {fileID: 21300000, guid: 87aaf0dcbda25384eb53a503e4dce73b, type: 3}
+  itemModel: {fileID: 3175826574787875816, guid: e3528253045777f40b3d069abc43316c, type: 3}
+  itemId: a0969928ed6d05b47b289dfc1aeeecde
+  itemDescription: "\u5F13:\n\u666E\u901A\u7684\u5F13"
+  strength: 0
+  agility: 0
+  intelligence: 0
+  vitality: 0
+  damage: 0
+  critPower: 0
+  critChance: 0
+  maxHealth: 0
+  armor: 0
+  evasion: 0
+  magicResistance: 0
+  fireDamage: 0
+  iceDamage: 0
+  lightingDamage: 0
+  keepBurningDamage: 0
+  equipmentType: 0

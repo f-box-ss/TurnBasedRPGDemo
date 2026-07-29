@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fd766146d314c9429a8cf36a051da71, type: 3}
+  m_Name: Shiled
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData_Equipment
+  itemType: 1
+  itemName: Shiled
+  icon: {fileID: 21300000, guid: cff2efe9308ef0e498953e34b621ae7e, type: 3}
+  itemModel: {fileID: 8157251875693065489, guid: f18228c69c7771b42a5020c5ef8aa0d9, type: 3}
+  itemId: 264a6911236ee2b41bb97f7e863178f7
+  itemDescription: "\u76FE\u724C:\n\u666E\u901A\u7684\u76FE\u724C"
+  strength: 0
+  agility: 0
+  intelligence: 0
+  vitality: 0
+  damage: 0
+  critPower: 0
+  critChance: 0
+  maxHealth: 0
+  armor: 0
+  evasion: 0
+  magicResistance: 0
+  fireDamage: 0
+  iceDamage: 0
+  lightingDamage: 0
+  keepBurningDamage: 0
+  equipmentType: 0

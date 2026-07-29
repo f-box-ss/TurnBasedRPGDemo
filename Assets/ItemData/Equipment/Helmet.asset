@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fd766146d314c9429a8cf36a051da71, type: 3}
+  m_Name: Helmet
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData_Equipment
+  itemType: 1
+  itemName: Helmet
+  icon: {fileID: 21300000, guid: 39525d793f17b8e45bb7ed2c4f321247, type: 3}
+  itemModel: {fileID: 1668635666164786492, guid: 699f32dbad8cf61419af821345c1966a, type: 3}
+  itemId: a2b702323aea03c45a49944e770d20ee
+  itemDescription: "\u5934\u76D4:\n\u666E\u901A\u7684\u5934\u76D4"
+  strength: 0
+  agility: 0
+  intelligence: 0
+  vitality: 0
+  physicalDamage: 0
+  critPower: 0
+  critChance: 0
+  maxHealth: 5
+  armor: 10
+  evasion: 0
+  magicResistance: 5
+  fireDamage: 0
+  iceDamage: 0
+  poisonDamage: 0
+  arcaneDamage: 0
+  equipmentType: 1

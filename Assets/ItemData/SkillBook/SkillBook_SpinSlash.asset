@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b72960b80798584e8d04f0ba23a386f, type: 3}
+  m_Name: SkillBook_SpinSlash
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData_SkillBook
+  itemType: 3
+  itemName: SkillBook_SpinSlash
+  icon: {fileID: 21300000, guid: 3324b5fa8f4fa124b9a57345ce67f5e6, type: 3}
+  itemModel: {fileID: 7321818949692030601, guid: 18e0bfb9f31726b44887ae7f48be28e6, type: 3}
+  itemId: 4009eff781ce705489e2d203dbf3272f
+  itemDescription: "\u53EF\u5B66\u4E60\u6280\u80FD: \u65CB\u98CE\u65A9\n"
+  skillClassName: Skill_SpinSlash
