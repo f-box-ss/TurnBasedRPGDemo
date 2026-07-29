@@ -1,0 +1,42 @@
+# Unity 生成文件
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+MemoryCaptures/
+
+# IDE / 编辑器
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.userosscache
+*.suo
+*.userprefs
+
+# 操作系统
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# ===== 第三方资产（体积大，不纳入版本控制）=====
+Assets/PolygonDungeonRealms/
+Assets/MagicArsenal/
+Assets/FantasyIconsMegaPack/
+Assets/Mafu's_Potions/
+Assets/Ultimate RPG Items Pack - Aug 2019/
+Assets/TextMesh Pro/
+Assets/TutorialInfo/
+
+# 第三方资产的 .meta 文件
+Assets/PolygonDungeonRealms.meta
+Assets/MagicArsenal.meta
+Assets/FantasyIconsMegaPack.meta
+Assets/Mafu's_Potions.meta
+Assets/Ultimate RPG Items Pack - Aug 2019.meta
