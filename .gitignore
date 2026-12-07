@@ -40,3 +40,19 @@ Assets/MagicArsenal.meta
 Assets/FantasyIconsMegaPack.meta
 Assets/Mafu's_Potions.meta
 Assets/Ultimate RPG Items Pack - Aug 2019.meta
+
+# ===== DSH：只提交本项目自建的技能，忽略第三方技能集与许可证缓存 =====
+.dsh/*
+!.dsh/skills/
+.dsh/skills/*
+!.dsh/skills/hexgrid-navigation/
+!.dsh/skills/turn-based-flow/
+!.dsh/skills/unit-state-machine/
+!.dsh/skills/skill-casting-pipeline/
+!.dsh/skills/combat-stats-and-buffs/
+!.dsh/skills/enemy-ai-decision/
+!.dsh/skills/save-load-persistence/
+!.dsh/skills/ui-panel-wiring/
+!.dsh/skills/inventory-and-loot/
+!.dsh/skills/camera-selection-input/
+!.dsh/skills/audio-and-destructibles/
