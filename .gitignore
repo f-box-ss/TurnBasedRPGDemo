@@ -56,3 +56,9 @@ Assets/Ultimate RPG Items Pack - Aug 2019.meta
 !.dsh/skills/inventory-and-loot/
 !.dsh/skills/camera-selection-input/
 !.dsh/skills/audio-and-destructibles/
+
+# ===== 临时/脚手架（不入库）=====
+.git-temp/
+QueueTest/
+Assets/TextMesh Pro.meta
+Assets/TutorialInfo.meta
